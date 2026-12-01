@@ -10,4 +10,4 @@ The module also supports the creation of dragging hitboxes similiar to Forsaken'
 
 # Links
 - [HitboxNine Module](https://create.roblox.com/store/asset/117051275893765/Hitbox-Nine?keyword=hitbox+nine&pageNumber=0&pagePosition=0)
-- [Documentation](https://example.com)
+- [Documentation](https://skaptrr.github.io/HitboxNine/)
