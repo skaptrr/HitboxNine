@@ -1,0 +1,49 @@
+site_name: HitboxNine
+site_url: https://skaptrr.github.io/HitboxNine
+site_author: skap (progamer_0702)
+site_description: "The official documentation for the roblox HitboxNine module."
+edit_uri: https://root/path/docs
+
+nav:
+  - Home: index.md
+  - About: about.md
+  - API Reference: api_ref.md
+  - Setup Guide: tutorial.md
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      media: "(prefers-color-scheme: light)"
+      primary: red
+      indigo: red
+      toggle:
+        icon: material/lightbulb
+        name: Dark Mode
+
+    - scheme: slate
+      media: "(prefers-color-scheme: dark)"
+      primary: red
+      indigo: red
+      toggle:
+        icon: material/lightbulb-outline
+        name: Light Mode
+  font:
+    text: Nunito
+  language: en
+  features:
+    - content.code.copy
+    - content.code.annotate
+    - content.code.select
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
