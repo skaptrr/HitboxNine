@@ -4,5 +4,5 @@ Welcome to the official documentation for HitboxNine. This contains the API refe
 HitboxNine is kept under the **MIT license**.
 
 # Links
-- Github Repo
+- [Github Repo](https://github.com/skaptrr/HitboxNine)
 - [HitboxNine Module](https://create.roblox.com/store/asset/117051275893765/Hitbox-Nine?keyword=hitbox+nine&pageNumber=0&pagePosition=0)
